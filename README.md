@@ -17,7 +17,7 @@
 ### 👨‍💻 About Me
 
 - 🔭 **Currently Engineering:** Distributed Systems, Edge Computing and Edge AI.
-- 🌱 **Core Technical Focus:** Cloud-native infrastructure, heterogeneous AI inference, Reinforcemen Learning, and Linux networking,
+- 🌱 **Core Technical Focus:** Cloud-native infrastructure, heterogeneous AI inference, Reinforcement Learning, and Linux networking,
 - 📝 **Technical Writing:** Read my blog at **[andrewwangdev.com](https://andrewwangdev.com)**.
 ---
 
