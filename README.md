@@ -53,7 +53,7 @@
 </td>
 <td width="42%" align="center" valign="middle">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndrewWangDev&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top Languages" />
+<img src="./assets/top-languages.svg" alt="Top Languages" />
 
 </td>
 </tr>
