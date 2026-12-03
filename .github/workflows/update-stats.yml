@@ -1,0 +1,74 @@
+
+name: Update Profile Statistics
+
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-statistics
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Generate Top Languages
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=AndrewWangDev&layout=compact&theme=github_dark&hide_border=true&langs_count=8
+          path: assets/top-languages.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Fetch Annual Contributions
+        id: contributions
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TOTAL=$(gh api graphql \
+            -f query='
+              query {
+                user(login: "AndrewWangDev") {
+                  contributionsCollection {
+                    contributionCalendar {
+                      totalContributions
+                    }
+                  }
+                }
+              }' \
+            --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
+
+          [[ "$TOTAL" =~ ^[0-9]+$ ]]
+          echo "total=$TOTAL" >> "$GITHUB_OUTPUT"
+
+      - name: Generate Activity Graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: AndrewWangDev
+          options: theme=github-compact&hide_border=true&area=true&days=31&custom_title=${{ steps.contributions.outputs.total }}%20contributions%20in%20the%20last%20year%20-%20Last%2031%20days
+          output_path: assets/stats/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit Updated Statistics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/top-languages.svg
+          git add assets/stats/activity-graph.svg
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update profile statistics"
+            git push
+          fi

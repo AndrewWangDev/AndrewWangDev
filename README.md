@@ -1,14 +1,15 @@
+
 <div align="center">
 
 # Hi 👋, I'm Andrew Wang Dev
 
 **CS Undergraduate ('27) @ Southwest Jiaotong University · Cloud-Native, Edge AI <br> Independent Full-Stack Developer**
 
-[![Blog](https://img.shields.io/badge/Tech_Blog-andrewwangdev.com-0F172A?style=flat-square&logo=astro&logoColor=white)](https://andrewwangdev.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-About_Me-1E293B?style=flat-square&logo=cloudflare&logoColor=F38020)](https://andrewwangdev.com/about/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrew_Wang-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrew-wang-swjtu/)
-[![X](https://img.shields.io/badge/X-@AndrewWangDev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/andrewwangdev)
-[![Email](https://img.shields.io/badge/Email-me%40andrewwangdev.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:me@andrewwangdev.com)
+[![Blog](./assets/badges/blog.svg)](https://andrewwangdev.com)
+[![Portfolio](./assets/badges/portfolio.svg)](https://andrewwangdev.com/about/)
+[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/andrew-wang-swjtu/)
+[![X](./assets/badges/x.svg)](https://x.com/andrewwangdev)
+[![Email](./assets/badges/email.svg)](mailto:me@andrewwangdev.com)
 
 </div>
 
@@ -17,8 +18,9 @@
 ### 👨‍💻 About Me
 
 - 🔭 **Currently Engineering:** Distributed Systems, Edge Computing and Edge AI.
-- 🌱 **Core Technical Focus:** Cloud-native infrastructure, heterogeneous AI inference, Reinforcement Learning, and Linux networking,
+- 🌱 **Core Technical Focus:** Cloud-native infrastructure, heterogeneous AI inference, Reinforcement Learning, and Linux networking.
 - 📝 **Technical Writing:** Read my blog at **[andrewwangdev.com](https://andrewwangdev.com)**.
+
 ---
 
 ### 🚀 Featured Engineering
@@ -48,7 +50,7 @@
 <tr>
 <td width="58%" align="left" valign="middle">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java,css,js,ts,linux,docker,aws,cloudflare,nginx,mysql,postgres,react,nodejs,git&perline=8" alt="Andrew's Tech Stack" />
+<img src="./assets/tech-stack.svg" alt="Andrew's Tech Stack" />
 
 </td>
 <td width="42%" align="center" valign="middle">
@@ -61,12 +63,11 @@
 
 ---
 
-
-### 📈 GitHub Contributions (2300+ in the last year)
+### 📈 GitHub Contributions
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AndrewWangDev&theme=github-compact&hide_border=true&area=true"
+    src="./assets/stats/activity-graph.svg"
     alt="Andrew Wang's GitHub Activity Graph"
     width="100%"
   />
