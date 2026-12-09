@@ -3,7 +3,8 @@
 
 # Hi 👋, I'm Andrew Wang Dev
 
-**CS Undergraduate ('27) @ Southwest Jiaotong University · Cloud-Native, Edge AI <br> Independent Full-Stack Developer**
+**Computer Science Undergraduate ('27) @ Southwest Jiaotong University <br>
+Independent Software Developer · Cloud Infrastructure, Distributed Systems & AI Systems**
 
 [![Blog](./assets/badges/blog.svg)](https://andrewwangdev.com)
 [![Portfolio](./assets/badges/portfolio.svg)](https://andrewwangdev.com/about/)
@@ -18,9 +19,9 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 **Currently Engineering:** Distributed Systems, Edge Computing and Edge AI.
-- 🌱 **Core Technical Focus:** Cloud-native infrastructure, heterogeneous AI inference, Reinforcement Learning, and Linux networking.
-- 📝 **Technical Writing:** Read my blog at **[andrewwangdev.com](https://andrewwangdev.com)**.
+- 🔭 **Engineering Focus:** Distributed Systems, Edge Computing and Edge AI.
+- 🌱 **Technical Focus:** Cloud-native infrastructure, heterogeneous AI inference, Reinforcement Learning, and reliability engineering.
+- 📝 **Technical Writing:** **[andrewwangdev.com](https://andrewwangdev.com)**.
 
 ---
 
@@ -29,19 +30,20 @@
 - ✨ **[NanoMesh](https://github.com/AndrewWangDev/NanoMesh)** ·
   *[Live Demo ↗](https://nano.andrewwangdev.com)*
 
-  A **Heterogeneous AI Pipeline Routing Engine** integrating browser-side
-  WebGPU/WASM inference, Cloudflare Workers AI, and external LLM providers.
-  Implements capability-aware model selection, sequential role-based workflows,
-  multimodal asset management, and provider fallback.
+  A **Multimodal AI Orchestration & Model Routing Engine** spanning browser-side
+  WebGPU/Wasm, Cloudflare Workers AI, and remote inference APIs.
+  Implements role-decoupled workflows, capability-aware model routing, frozen execution plans, cross-tier handovers, node-level failover, and durable multi-turn state with idempotent credit settlement.
 
 - ⚡ **[Panic Design](https://github.com/AndrewWangDev/Panic_Design)** ·
   *[Live Demo ↗](https://panic.andrewwangdev.com)* ·
   *[Data Plane ↗](https://github.com/AndrewWangDev/Panic_Design_Gateway)*
 
-  An **AI-Driven Chaos Engineering Engine** built around separated control and
-  data planes for distributed system resilience testing. Supports SDK-free
-  L4/L7 fault injection, M2M APIs, Agent Skill integration, automated experiment
-  parameter generation, and real-time network telemetry.
+  An **Edge-Native Chaos Engineering Platform** with independently deployed
+  control and data planes. Implements signed experiment policies,
+  agentless HTTP-level fault injection, bounded revocation caching,
+  and correlated execution telemetry and audit logs.
+  Exposes a web console, REST APIs, and native MCP with
+  AI-assisted experiment configuration.
 
 ---
 
