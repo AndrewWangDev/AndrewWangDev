@@ -20,7 +20,6 @@
 - 🔭 **Currently Engineering:** Distributed Systems, Edge Computing and Edge AI.
 - 🌱 **Core Technical Focus:** Cloud-native infrastructure, heterogeneous AI inference, Reinforcement Learning, and Linux networking.
 - 📝 **Technical Writing:** Read my blog at **[andrewwangdev.com](https://andrewwangdev.com)**.
-- 🔐 **[OpenPGP Public Key](https://andrewwangdev.com/.well-known/pgp-key.asc)** · Fingerprint `E207 CF6E D9F5 7EB4 7629 38B2 5340 D839 5E0C E2AD`
 
 ---
 
