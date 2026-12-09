@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="20" role="img" aria-label="OpenPGP Public Key">
+  <title>OpenPGP Public Key</title>
+  <g shape-rendering="crispEdges">
+    <rect width="72" height="20" fill="#555"/>
+    <rect x="72" width="66" height="20" fill="#0f766e"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="11">
+    <text x="36" y="14">OpenPGP</text>
+    <text x="105" y="14">Public Key</text>
+  </g>
+</svg>

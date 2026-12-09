@@ -10,6 +10,7 @@
 [![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/andrew-wang-swjtu/)
 [![X](./assets/badges/x.svg)](https://x.com/andrewwangdev)
 [![Email](./assets/badges/email.svg)](mailto:me@andrewwangdev.com)
+[![OpenPGP Public Key](./assets/badges/openpgp.svg)](https://andrewwangdev.com/.well-known/pgp-key.asc)
 
 </div>
 
